@@ -1,4 +1,5 @@
 # 0504
+https://docs.google.com/spreadsheets/d/169ONrC3WZPlnS0DoYp2yynQFGkJBAdt8bNUeaJT9gQk/copy
 // ==========================================
 // 1. 請在這裡填入你的 Gemini API Key
 // ==========================================
